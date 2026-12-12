@@ -1,7 +1,7 @@
 {
   "initialized": true,
   "lastGlobalChangenumber": 0,
-  "lastAppChangenumber": 42075755,
+  "lastAppChangenumber": 42122429,
   "lastBuildId": "27215354",
   "lastBranches": {
     "public": {
@@ -72,5 +72,5 @@
     }
   },
   "lastName": "Counter-Strike 2",
-  "lastSeenAt": "2026-12-11T07:59:57.969Z"
+  "lastSeenAt": "2026-12-12T01:23:31.332Z"
 }
